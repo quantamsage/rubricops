@@ -1,6 +1,6 @@
 # Incremental GitHub delivery queue
 
-Repository: https://github.com/judie-paul/rubricops
+Repository: https://github.com/quantamsage/rubricops
 
 This directory preserves the staged delivery plan and original issue/PR drafts.
 Actual issues are #1–#4 and matching PRs are #5–#8. See PROGRESS.md for links.
