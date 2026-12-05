@@ -1,6 +1,6 @@
 # RubricOps
 
-[Repository](https://github.com/judie-paul/rubricops) · [CI checks](https://github.com/judie-paul/rubricops/actions)
+[Repository](https://github.com/quantamsage/rubricops) · [CI checks](https://github.com/quantamsage/rubricops/actions)
 
 An evaluation review platform for teams scoring model responses. Tasks enter a
 queue, two evaluators independently score each response against a fixed rubric,

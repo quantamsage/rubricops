@@ -35,16 +35,16 @@
 
 ## External status
 
-Repository: https://github.com/judie-paul/rubricops
+Repository: https://github.com/quantamsage/rubricops
 
 Incremental delivery (linked issues #1–#4):
 
-- [PR #5](https://github.com/judie-paul/rubricops/pull/5): repository standards.
-- [PR #6](https://github.com/judie-paul/rubricops/pull/6): persistent evaluation core.
-- [PR #7](https://github.com/judie-paul/rubricops/pull/7): responsive workspace.
-- [PR #8](https://github.com/judie-paul/rubricops/pull/8): reproducible delivery and CI.
+- [PR #5](https://github.com/quantamsage/rubricops/pull/5): repository standards.
+- [PR #6](https://github.com/quantamsage/rubricops/pull/6): persistent evaluation core.
+- [PR #7](https://github.com/quantamsage/rubricops/pull/7): responsive workspace.
+- [PR #8](https://github.com/quantamsage/rubricops/pull/8): reproducible delivery and CI.
 
-[Full remote verification](https://github.com/judie-paul/rubricops/actions/runs/36770923318)
+[Full remote verification](https://github.com/quantamsage/rubricops/actions/runs/36770923318)
 passed: lint, typing, formatting, 13 unit/adapter tests, 7 PostgreSQL integration
 tests, production build, 4 Chromium scenarios and Docker image build. GitHub is
 the authority for each PR's current merge/check status and release status.
